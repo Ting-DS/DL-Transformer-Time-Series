@@ -1,10 +1,6 @@
-# Transformer-Based Multivariate Time-Series Forecasting with Quantile Regression
+# Deep Learning Multivariate Time-Series Forecasting with Quantile Regression
 
-### An Informer-Based Comparative Study of Solar and Geomagnetic Activity
-
-**Ting Lu | M.S. in Biostatistics, New York University | 2022–2023**
-
-Supervised by Dr. Hai Shu
+### An Transformer-Based Comparative Study of Solar and Geomagnetic Activity
 
 ![Python](https://img.shields.io/badge/Python-386DA8?style=flat-square)
 ![PyTorch](https://img.shields.io/badge/PyTorch-386DA8?style=flat-square)
@@ -67,18 +63,6 @@ $$
 
 The 5th and 95th percentiles define a nominal 90% prediction interval.
 
-### Experimental Configuration
-
-| Parameter | Setting |
-|---|---|
-| Architecture | Informer |
-| Attention | ProbSparse Self-Attention |
-| Window Size | 60 |
-| Loss Function | Average Quantile Loss |
-| Framework | PyTorch 1.9.0 |
-| Environment | Python 3.8 |
-| GPU | NVIDIA RTX 3090 (24 GB) |
-
 ## 4. Experimental Results
 
 ### Model Performance
@@ -127,21 +111,7 @@ Compared with the univariate model, the multivariate quantile Informer model ach
 - An 18% reduction in RMSE for Ap geomagnetic index prediction.
 - Improved prediction interval coverage for sunspot number and solar radio flux.
 
-Limitations include computational cost, limited model interpretability, challenging hyperparameter optimization, and insufficient prediction interval coverage for the Ap geomagnetic index.
-
-## 6. Repository Structure
-
-```text
-DL-Transformer-Time-Series/
-├── code/Informer/       # Informer implementation and forecasting scripts
-├── data/                # Solar and geomagnetic datasets
-├── trained_models/      # Saved model checkpoint
-├── figures/             # Thesis architecture and results
-├── requirements.txt
-└── README.md
-```
-
-**Repository Note:** The results presented above are from the final master's thesis. The currently available code primarily contains the earlier univariate Informer implementation and does not fully reproduce the final multivariate quantile model.
+Limitations include computational cost, limited model interpretability, and insufficient prediction interval coverage for the Ap geomagnetic index.
 
 ## 7. References & Acknowledgments
 
